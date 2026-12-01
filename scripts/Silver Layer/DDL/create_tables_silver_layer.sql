@@ -47,9 +47,9 @@ CREATE TABLE silver.crm_sales_details(
 	sls_ord_num varchar(50),
 	sls_prd_key varchar(50),
 	sls_cust_id int,
-	sls_order_dt int,
-	sls_ship_dt int,
-	sls_due_dt int,
+	sls_order_dt date, --change to date
+	sls_ship_dt date, --chanage to date
+	sls_due_dt date, --change to date
 	sls_sales int,
 	sls_quantity int,
 	sls_price int,
