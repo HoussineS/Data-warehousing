@@ -12,7 +12,7 @@ prd_start_dt,
 prd_end_dt
 )
 
- SELECT  top 100 
+ SELECT  
       [prd_id],
       replace(substring(prd_key,1,5),'-','_') as cat_id,
       substring(prd_key,7 ,len(prd_key)) as prd_key

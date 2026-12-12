@@ -2,7 +2,6 @@
 -- prd_key and prd_id is unique 
 
 CREATE VIEW gold.dim_products as
-
 SELECT
        ROW_NUMBER() OVER(ORDER BY cp.prd_start_dt,cp.prd_key) as product_key
       ,cp.prd_id as product_id
